@@ -1,0 +1,15 @@
+# 国内镜像源：使用阿里云 PyPI 镜像（缺失的包可临时加
+# --extra-index-url https://pypi.org/simple）
+--index-url https://mirrors.aliyun.com/pypi/simple/
+
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+pydantic>=2.7
+pydantic-settings>=2.3
+pi-agent>=0.1.0
+openai>=1.40
+httpx>=0.27
+websockets>=12
+# 本地 embedding（ONNX Runtime，CPU 运行，不依赖第三方接口）
+fastembed>=0.5.1
